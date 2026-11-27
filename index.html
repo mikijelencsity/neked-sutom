@@ -10,113 +10,6 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
-  <style>
-    /* ── Őszi újdonságok – poszterfal a főoldalon ─────────────── */
-    .oszi-home-section {
-      padding: 4.5rem 0;
-      background: var(--bg-cream);
-      position: relative;
-      overflow: hidden;
-    }
-
-    .oszi-home-section::before {
-      content: '';
-      position: absolute;
-      top: -120px; left: -100px;
-      width: 420px; height: 420px;
-      background: radial-gradient(circle, rgba(200,168,78,0.18) 0%, transparent 70%);
-      border-radius: 50%;
-      pointer-events: none;
-    }
-
-    .oszi-home-section::after {
-      content: '';
-      position: absolute;
-      bottom: -140px; right: -120px;
-      width: 480px; height: 480px;
-      background: radial-gradient(circle, rgba(200,168,78,0.14) 0%, transparent 70%);
-      border-radius: 50%;
-      pointer-events: none;
-    }
-
-    .oszi-home-section .section__header--center { position: relative; z-index: 1; }
-    .oszi-home-section .divider--center { background: var(--gold-gradient); }
-
-    .oszi-home-flyers {
-      position: relative;
-      z-index: 1;
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 2rem;
-      max-width: 740px;
-      margin: 0 auto;
-      padding: 1rem 0 0;
-    }
-
-    .oszi-home-flyer {
-      display: block;
-      position: relative;
-      border-radius: calc(var(--radius) - 6px);
-      padding: 7px;
-      background: var(--gold-gradient);
-      box-shadow: 0 16px 36px rgba(26,23,20,0.22);
-      transform: rotate(-2.5deg);
-      transition: transform 0.4s cubic-bezier(0.16,1,0.3,1), box-shadow 0.4s ease;
-    }
-
-    .oszi-home-flyers a.oszi-home-flyer:nth-child(2) {
-      transform: rotate(2.5deg);
-    }
-
-    .oszi-home-flyer:hover {
-      transform: rotate(0deg) translateY(-8px) scale(1.03);
-      box-shadow: 0 22px 46px rgba(200,168,78,0.3), 0 16px 36px rgba(26,23,20,0.25);
-      z-index: 2;
-    }
-
-    .oszi-home-flyer__inner {
-      position: relative;
-      border-radius: calc(var(--radius) - 10px);
-      overflow: hidden;
-    }
-
-    .oszi-home-flyer img {
-      width: 100%;
-      display: block;
-      transition: transform 0.7s cubic-bezier(0.16,1,0.3,1);
-    }
-
-    .oszi-home-flyer:hover img { transform: scale(1.04); }
-
-    .oszi-home-flyer__ribbon {
-      position: absolute;
-      top: 0.85rem;
-      right: -2.1rem;
-      background: var(--dark);
-      color: var(--gold-light);
-      font-size: 0.6rem;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      padding: 0.3rem 2.3rem;
-      transform: rotate(45deg);
-      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
-      z-index: 2;
-    }
-
-    .oszi-home-cta {
-      position: relative;
-      z-index: 1;
-      text-align: center;
-      margin-top: 1.75rem;
-    }
-
-    @media (max-width: 760px) {
-      .oszi-home-flyers { grid-template-columns: 1fr; max-width: 340px; gap: 1.75rem; }
-      .oszi-home-flyer,
-      .oszi-home-flyers a.oszi-home-flyer:nth-child(2) { transform: rotate(-1.5deg); }
-    }
-  </style>
 </head>
 <body>
 
@@ -151,7 +44,7 @@
 <div class="ujdonsag" style="margin-top:var(--nav-h)">
   <div class="container ujdonsag__inner">
     <span class="ujdonsag__badge">Újdonság</span>
-    <p class="ujdonsag__text">Újra van heti menü! 11.17–11.20. között: <strong>marhagulyás</strong> és <strong>zöldborsófőzelék grillkolbásszal</strong>.</p>
+    <p class="ujdonsag__text">Heti menü 11.24–11.27. között: <strong>csorba leves húsgolyókkal</strong> és <strong>bácskai rizses hús</strong>. Új: <strong>Pho Péntek</strong>!</p>
     <a href="#heti-menu" class="btn btn--outline-white" style="font-size:0.7rem;padding:0.35rem 1rem;">Megnézem →</a>
   </div>
 </div>
@@ -250,7 +143,7 @@
 <section class="section weekly-section" id="heti-menu" aria-label="Heti menüajánlat">
   <div class="container">
     <div class="section__header--center reveal">
-      <span class="section-label">Ezen a héten · 11.17–11.20.</span>
+      <span class="section-label">Ezen a héten · 11.24–11.27.</span>
       <h2>Heti menüajánlatunk</h2>
       <div class="divider divider--center"></div>
       <p>Egy leves és egy főétel — frissen, a készlet erejéig.</p>
@@ -258,23 +151,23 @@
 
     <div class="weekly-grid reveal">
       <article class="weekly-card weekly-card--main">
-        <img class="weekly-card__img" src="assets/images/heti-menu/fogas.jpg" alt="Zöldborsófőzelék grillkolbásszal és lángoscsíkokkal" loading="lazy" />
+        <img class="weekly-card__img" src="assets/images/heti-menu/fogas.jpg" alt="Bácskai rizses hús csemegeuborkával és lángoscsíkokkal" loading="lazy" />
         <div class="weekly-card__body">
           <span class="weekly-card__kind">Főétel</span>
-          <h3 class="weekly-card__name">Zöldborsófőzelék grillkolbásszal, fokhagymás, kovászos lángoscsíkokkal</h3>
-          <p class="weekly-card__desc">Zöldborsóból főzve, pirított grillkolbásszal.</p>
+          <h3 class="weekly-card__name">Bácskai rizses hús csemegeuborkával, fokhagymás, kovászos lángoscsíkokkal</h3>
+          <p class="weekly-card__desc">Bácskai rizses hús csemegeuborkával és fokhagymás, kovászos lángoscsíkokkal.</p>
           <span class="weekly-card__tag">Tejfehérjementes étel</span>
           <div class="weekly-card__price-wrap"><span class="weekly-card__price">1 990 Ft <small>+ 150 Ft elvitel esetén</small></span></div>
         </div>
       </article>
 
       <article class="weekly-card weekly-card--soup">
-        <img class="weekly-card__img" src="assets/images/heti-menu/leves.jpg" alt="Marhagulyás zöldségekkel, csipetkével és lángoscsíkokkal" loading="lazy" />
+        <img class="weekly-card__img" src="assets/images/heti-menu/leves.jpg" alt="Csorba leves húsgolyókkal és lángoscsíkokkal" loading="lazy" />
         <div class="weekly-card__body">
           <span class="weekly-card__kind">Leves</span>
-          <h3 class="weekly-card__name">Marhagulyás sok zöldséggel és csipetkével (0,5 l), fokhagymás, kovászos lángoscsíkokkal</h3>
-          <p class="weekly-card__desc">Sok zöldséggel és csipetkével, 0,5 l-es adag.</p>
-          <span class="weekly-card__tag">Tejfehérjementes étel</span>
+          <h3 class="weekly-card__name">Csorba leves sertéshúsgolyókkal (0,5 l), fokhagymás, kovászos lángoscsíkokkal</h3>
+          <p class="weekly-card__desc">0,5 liter leves savanyú káposztával, burgonyával, laktózmentes tejföllel és sertéshúsgolyókkal.</p>
+          <span class="weekly-card__tag">Laktózmentes étel</span>
           <div class="weekly-card__price-wrap"><span class="weekly-card__price">1 990 Ft <small>+ 150 Ft elvitel esetén</small></span></div>
         </div>
       </article>
@@ -293,151 +186,85 @@
 </section>
 
 
-<!-- ── ŐSZI ÚJDONSÁGOK ────────────────────────────── -->
-<section class="section oszi-home-section" aria-label="Őszi újdonságaink">
-  <div class="container">
-    <div class="section__header--center reveal">
-      <span class="section-label">🍂 Megérkezett az ősz</span>
-      <h2>Őszi újdonságaink</h2>
-      <div class="divider divider--center"></div>
-      <p>Melengető italok, amelyek egy kicsit a testünket és a lelkünket is átölelik.</p>
-    </div>
-
-    <div class="oszi-home-flyers reveal">
-      <a href="szorpjeink.html" class="oszi-home-flyer">
-        <span class="oszi-home-flyer__ribbon">Új</span>
-        <span class="oszi-home-flyer__inner">
-          <img src="assets/images/oszi-ujdonsagok/flyer-pisztacias-matcha-sutotokos.jpg" alt="Fall Drinks Special – Pisztáciás matcha 1390 Ft, Sütőtökös latte 1190 Ft" loading="lazy" />
-        </span>
-      </a>
-      <a href="szorpjeink.html" class="oszi-home-flyer">
-        <span class="oszi-home-flyer__ribbon">Új</span>
-        <span class="oszi-home-flyer__inner">
-          <img src="assets/images/oszi-ujdonsagok/flyer-csokis-kakao-tonkababos.jpg" alt="Fall Drinks Special – Extra csokis pillecukros kakaó 900 Ft, Tonkababos ube latte 1390 Ft" loading="lazy" />
-        </span>
-      </a>
-    </div>
-
-    <div class="oszi-home-cta reveal">
-      <a href="szorpjeink.html" class="btn btn--primary">Az összes őszi ital →</a>
-    </div>
-  </div>
-</section>
-
-
-<!-- ── VASÁRNAPI BRUNCH SZEKCIÓ ────────────────────────────── -->
-<section class="section brunch-section" id="brunch" aria-label="Vasárnapi Brunch">
+<!-- ── PHO PÉNTEK SZEKCIÓ ────────────────────────────── -->
+<section class="section pho-section" id="pho-pentek" aria-label="Pho Péntek">
   <div class="container" style="margin-bottom: 5%;">
 
-    <!-- Fejléc -->
     <div class="section__header--center reveal">
-      <span class="section-label">Csak vasárnap</span>
-      <h2>Vasárnapi Brunch<br>a Neked Sütömmel</h2>
+      <span class="section-label">Minden pénteken</span>
+      <h2>Pho Péntek<br>a Neked Sütömben</h2>
       <div class="divider divider--center"></div>
-      <p>Lazíts velünk minden vasárnap reggel! Kétszemélyes vagy egyszemélyes tál,<br>és minden bruncholni vágyó vendégnek <strong style="color:var(--gold-dark)">1 dl ajándék pezsgő</strong> jár köszöntőként.</p>
+      <p>Kiadós, szívmelengető vietnámi Pho leves minden pénteken.<br>Kizárólag <strong style="color:var(--gold-dark)">előrendelés alapján</strong> készül, hogy tényleg friss legyen.</p>
     </div>
 
-    <!-- Fő tartalom: kép bal, info jobb -->
-    <div class="brunch-layout reveal">
+    <div class="pho-layout reveal">
 
-      <!-- Képgaléria -->
-      <div class="brunch-gallery">
-        <!-- Főkép -->
-        <div class="brunch-gallery__main">
-          <img src="assets/images/brunch3.jpeg"
-               alt="Vasárnapi Brunch tál – Neked Sütöm"
-               loading="lazy" />
-          <div class="brunch-gallery__badge">
-            <span class="brunch-gallery__badge-icon">🥂</span>
-            <span>+1 dl pezsgő ajándék</span>
-          </div>
+      <div class="pho-gallery">
+        <div class="pho-gallery__badge">
+          <span class="pho-gallery__badge-icon">🍜</span>
+          <span>Csak előrendelésre</span>
         </div>
-
-        <!-- Kis képek -->
-        <div class="brunch-gallery__thumbs">
-          <div class="brunch-gallery__thumb" id="BrunchKep">
-            <img src="assets/images/brunch2.jpeg"
-                 alt="Brunch tál részlet" loading="lazy" />
+        <div class="pho-gallery__main">
+          <img src="assets/images/pho-pentek/pho-foto-1.jpg"
+               alt="Pho leves ropogósra sült malac császárral, lágy tojással és lime-mal – Neked Sütöm"
+               loading="lazy" />
+        </div>
+        <div class="pho-gallery__thumbs">
+          <div class="pho-gallery__thumb">
+            <img src="assets/images/pho-pentek/pho-foto-2.jpg"
+                 alt="Három tál Pho leves pálcikával" loading="lazy" />
           </div>
-          <div class="brunch-gallery__thumb">
-            <img src="assets/images/brunch4.jpeg"
-                 alt="Italok a brunchhoz" loading="lazy" />
-          </div>
-          <div class="brunch-gallery__thumb">
-            <img src="assets/images/brunch5.jpeg"
-                 alt="Brunch lángos" loading="lazy" />
+          <div class="pho-gallery__thumb">
+            <img src="assets/images/pho-pentek/pho-foto-3.jpg"
+                 alt="Pho leves tálak sorban" loading="lazy" />
           </div>
         </div>
       </div>
 
-      <!-- Infó panel -->
-      <div class="brunch-info">
+      <div class="pho-info">
 
-        <!-- Időpont pill -->
-        <div class="brunch-time-pill">
-          <span class="brunch-time-pill__icon">🕗</span>
+        <div class="pho-time-pill">
+          <span class="pho-time-pill__icon">🕙</span>
           <div>
-            <span class="brunch-time-pill__label">Minden vasárnap</span>
-            <span class="brunch-time-pill__time">8:00 – 13:00</span>
+            <span class="pho-time-pill__label">Minden péntek · átvétel</span>
+            <span class="pho-time-pill__time">10:00 – 17:00</span>
           </div>
         </div>
 
-        <!-- Ajánlatok -->
-        <div class="brunch-offers">
-
-          <!-- Kétszemélyes -->
-          <div class="brunch-offer brunch-offer--featured">
-            <div class="brunch-offer__tag">Legnépszerűbb</div>
-            <div class="brunch-offer__header">
-              <div class="brunch-offer__icon">👫</div>
+        <div class="pho-offers">
+          <div class="pho-offer pho-offer--featured">
+            <div class="pho-offer__tag">Új</div>
+            <div class="pho-offer__header">
+              <div class="pho-offer__icon">🍜</div>
               <div>
-                <h3 class="brunch-offer__title">Kétszemélyes tál</h3>
-                <p class="brunch-offer__subtitle">Bőséges reggeli két főre</p>
+                <h3 class="pho-offer__title">Vietnámi Pho leves</h3>
+                <p class="pho-offer__subtitle">Egy adag 0,7–0,8 liter</p>
               </div>
             </div>
-            <p class="brunch-offer__desc">
-              Gondosan összeállított, bőséges brunch tál két személynek — friss lángos alapokra építve, szezonális feltétekkel és változatos körítésekkel.
+            <p class="pho-offer__desc">
+              Gazdag Pho alaplében rizstészta, ropogósra sült malac császár, mungóbabcsíra, friss koriander, lime, lágy tojás és fekete szezám. Mellé savanyított fokhagymát és chilit adunk.
             </p>
-            <div class="brunch-offer__features">
-              <span>✦ 2 személyre</span>
-              <span>✦ 2×1 dl pezsgő</span>
-              <span>✦ Frissen sütve</span>
+            <div class="pho-offer__features">
+              <span>✦ 0,7–0,8 l adag</span>
+              <span>✦ Elviteli díj: +150 Ft</span>
+              <span>✦ Helyben is fogyasztható, ha az időjárás engedi</span>
             </div>
-            <div class="brunch-offer__price-row">
-              <span class="brunch-offer__price">5 990 Ft</span>
-              <a href="kapcsolat.html" class="btn btn--primary" style="font-size:0.78rem;padding:0.65rem 1.5rem;">Foglalj helyet →</a>
+            <div class="pho-offer__price-row">
+              <span class="pho-offer__price">2 990 Ft</span>
+              <a href="tel:+36202636179" class="btn btn--primary" style="font-size:0.78rem;padding:0.65rem 1.5rem;">📞 06 20 263 6179</a>
             </div>
           </div>
+        </div><!-- /pho-offers -->
 
-          <!-- Egyszemélyes -->
-          <div class="brunch-offer">
-            <div class="brunch-offer__header">
-              <div class="brunch-offer__icon">👤</div>
-              <div>
-                <h3 class="brunch-offer__title">Egyszemélyes tál</h3>
-                <p class="brunch-offer__subtitle">Tökéletes önmagadnak</p>
-              </div>
-            </div>
-            <p class="brunch-offer__desc">
-              Egyéni brunch élmény — egy főre tervezett, gondos adaggal, hogy ne maradj éhesen. Jár hozzá az 1 dl köszöntő pezsgő is.
-            </p>
-            <div class="brunch-offer__features">
-              <span>✦ 1 személyre</span>
-              <span>✦ 1 dl pezsgő</span>
-              <span>✦ Frissen sütve</span>
-            </div>
-            <div class="brunch-offer__price-row">
-              <span class="brunch-offer__price">2 990 Ft</span>
-              <a href="kapcsolat.html" class="btn btn--outline" style="font-size:0.78rem;padding:0.65rem 1.5rem;">Foglalj helyet →</a>
-            </div>
-          </div>
+        <p class="pho-note">
+          <strong>Hogyan rendelj?</strong> A rendeléseket minden pénteken a következő hét szerdáig adhatod le, adagonként, telefonon vagy Messenger-üzenetben a Neked Sütöm Facebook-oldalán. A levest az adott pénteken 10:00 és 17:00 óra között veheted át a büfékocsinál (Baja, Dr. Alföldi József tér 1.).
+        </p>
 
-        </div><!-- /brunch-offers -->
-
-      </div><!-- /brunch-info -->
-    </div><!-- /brunch-layout -->
+      </div><!-- /pho-info -->
+    </div><!-- /pho-layout -->
 
   </div>
+</section>
 
 
 <!-- KÍNÁLATUNK TEASER -->
@@ -611,32 +438,32 @@
 <div class="weekly-popup" id="weeklyPopup" role="dialog" aria-modal="true" aria-labelledby="weeklyPopupTitle" aria-hidden="true">
   <div class="weekly-popup__card">
     <button class="weekly-popup__close" type="button" aria-label="Bezárás">&times;</button>
-    <span class="weekly-popup__label">Ezen a héten · 11.17–11.20.</span>
+    <span class="weekly-popup__label">Ezen a héten · 11.24–11.27.</span>
     <h2 class="weekly-popup__title" id="weeklyPopupTitle">Heti menüajánlatunk</h2>
 
     <div class="weekly-popup__dish weekly-popup__dish--main">
-      <img class="weekly-popup__img" src="assets/images/heti-menu/fogas.jpg" alt="Zöldborsófőzelék grillkolbásszal és lángoscsíkokkal" loading="lazy" />
+      <img class="weekly-popup__img" src="assets/images/heti-menu/fogas.jpg" alt="Bácskai rizses hús csemegeuborkával és lángoscsíkokkal" loading="lazy" />
       <div>
         <span class="weekly-popup__kind">Főétel</span>
-        <h3 class="weekly-popup__name">Zöldborsófőzelék grillkolbásszal<span class="wp-x">, fokhagymás, kovászos lángoscsíkokkal</span></h3>
-        <p class="weekly-popup__desc">Zöldborsóból főzve, pirított grillkolbásszal.</p>
+        <h3 class="weekly-popup__name">Bácskai rizses hús csemegeuborkával<span class="wp-x">, fokhagymás, kovászos lángoscsíkokkal</span></h3>
+        <p class="weekly-popup__desc">Bácskai rizses hús csemegeuborkával és fokhagymás, kovászos lángoscsíkokkal.</p>
         <p class="weekly-popup__allergy">(Tejfehérjementes étel)</p>
         <p class="weekly-popup__price">1 990 Ft <small>+ 150 Ft elvitel esetén</small></p>
       </div>
     </div>
 
     <div class="weekly-popup__dish weekly-popup__dish--soup">
-      <img class="weekly-popup__img" src="assets/images/heti-menu/leves.jpg" alt="Marhagulyás zöldségekkel, csipetkével és lángoscsíkokkal" loading="lazy" />
+      <img class="weekly-popup__img" src="assets/images/heti-menu/leves.jpg" alt="Csorba leves húsgolyókkal és lángoscsíkokkal" loading="lazy" />
       <div>
         <span class="weekly-popup__kind">Leves</span>
-        <h3 class="weekly-popup__name">Marhagulyás<span class="wp-x"> sok zöldséggel és csipetkével</span> (0,5 l)<span class="wp-x">, fokhagymás, kovászos lángoscsíkokkal</span></h3>
-        <p class="weekly-popup__desc">Sok zöldséggel és csipetkével, 0,5 l-es adag.</p>
-        <p class="weekly-popup__allergy">(Tejfehérjementes étel)</p>
+        <h3 class="weekly-popup__name">Csorba leves<span class="wp-x"> sertéshúsgolyókkal</span> (0,5 l)<span class="wp-x">, fokhagymás, kovászos lángoscsíkokkal</span></h3>
+        <p class="weekly-popup__desc">Savanyú káposztával, burgonyával, laktózmentes tejföllel és sertéshúsgolyókkal.</p>
+        <p class="weekly-popup__allergy">(Laktózmentes étel)</p>
         <p class="weekly-popup__price">1 990 Ft <small>+ 150 Ft elvitel esetén</small></p>
       </div>
     </div>
 
-    <p class="weekly-popup__note">Mindkét étel tejfehérjementes, mellé fokhagymás, kovászos lángoscsíkot adunk.</p>
+    <p class="weekly-popup__note">A leves laktózmentes, a rizses hús tejfehérjementes. Mellé fokhagymás, kovászos lángoscsíkot adunk.</p>
   </div>
 </div>
 
